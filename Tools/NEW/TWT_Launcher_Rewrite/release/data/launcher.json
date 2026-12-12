@@ -1,0 +1,284 @@
+{
+  "version": 2,
+  "settings": {
+    "base_path": "E:/Documents/Coding/Python_TWT_EXE/TWT可执行程序",
+    "minimize_on_launch": true,
+    "show_notifications": true,
+    "auto_scan": true,
+    "workflow_hint_expanded": true,
+    "log_launch": true,
+    "last_page": "home",
+    "font_scale": 1.0,
+    "show_tooltips": true,
+    "theme": "dracula"
+  },
+  "favorites": [
+    "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\1-线性理论\\useful_tool_cn_calc-pyqt5.exe",
+    "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\1-线性理论\\单端行波管线性理论频域优化器_pyqt_line_gainfreqproductopt_single-pyqt.exe",
+    "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\1-线性理论\\单频点线性理论计算器line_gain_gui_vclassic-pyqt5.exe",
+    "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\1-线性理论\\多腔行波管线性理论单频点计算器_line_gain_gui-mixd-simple_v3x.exe",
+    "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\1-线性理论\\多腔行波管线性理论频域计算器_pyqt_line_gain_main-mixd-morecomplex_vn_pyqt_.exe",
+    "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\0-数据前处理\\hfss数据后处理_simple.exe",
+    "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\0-数据前处理\\hfss_cst数据后处理_advance.exe",
+    "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\0-数据前处理\\相速度跳变pvt系数计算pvt_coff_calc.exe",
+    "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\2-圆形束大信号\\普通圆形束行波管\\version_2026\\扫频分析\\多腔行波管全频域分析器_pyqt_noline__maingui_mixd_with_pvt-vceam_super.exe",
+    "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\2-圆形束大信号\\普通圆形束行波管\\version_2026\\单频点分析\\多腔圆形束行波管单频点分析_pyqt_maingui_single_frequncy_super (2).exe",
+    "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\2-圆形束大信号\\普通圆形束行波管\\version_2026\\全周期相速度优化\\多腔行波管多频点全周期相速优化器_pyqt_noline__pvtopt-mutilfreq-morvea_al_vcbeam-super.exe",
+    "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\2-圆形束大信号\\普通圆形束行波管\\version_2026\\全周期相速度优化\\多腔行波管多频点全周期相速优化器_pyqt_noline__pvtopt-mutilfreq-mode_al-vcbeam-2026.exe",
+    "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\2-圆形束大信号\\普通圆形束行波管\\version_2026\\全周期相速度优化\\多腔行波管多频点全周期相速优化器_pyqt_noline__pvtopt-mutilfreq-cma_es-vcbeam-2026.exe",
+    "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\2-圆形束大信号\\普通圆形束行波管\\version_2026\\全周期相速度优化\\多腔行波管单频点全周期相速优化器_pyqt_noline__pvtopt-ddeal-vcbeam-2026.exe",
+    "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\2-圆形束大信号\\倍频谐波圆形束行波管\\pyqt_maingui_single_frequncy_verharmonic.exe",
+    "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\2-圆形束大信号\\倍频谐波圆形束行波管\\多腔谐波倍频圆形束行波管全频域分析器_pyqt_noline__maingui_mixd_pvt-vcbharmonic_vf (2).exe",
+    "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\2-圆形束大信号\\倍频谐波圆形束行波管\\多腔谐波倍频圆形束行波管单频点全周期相速优化_pyqt_noline__pvtopt-dde_al_vcbharmonic_vfdevs.exe",
+    "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\2-圆形束大信号\\倍频谐波圆形束行波管\\多腔谐波倍频圆形束行波管多频点全周期相速优化_pyqt_noline__pvtopt-dde_al_vcbharmonic_vfmutlifreq.exe",
+    "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\2-圆形束大信号\\普通圆形束行波管\\version_2026\\单频点分析\\多腔圆形束行波管单频点分析_pyqt_maingui_single_frequncy_mixdesperd-2026.exe",
+    "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\2-圆形束大信号\\混合色散圆形束行波管\\version_2026\\双混合色散\\多腔混合色散行波管全频域分析器_pyqt_noline__maingui_mixd_with_pvt-vcbmutilply-2026.exe",
+    "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\2-圆形束大信号\\混合色散圆形束行波管\\version_2026\\双混合色散\\多腔混合色散行波管单频点全周期相速优化_pyqt_noline__pvtopt-dde_al_mixd_with_pvt-vcbmutilply-2026.exe",
+    "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\2-圆形束大信号\\混合色散圆形束行波管\\version_2026\\超级混合色散\\超级混合色散多腔行波管全频域分析器_pyqt_noline__maingui_mixd_with_pvt-vcbmutilply_vmutilsesan-super.exe",
+    "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\2-圆形束大信号\\普通圆形束行波管\\单频点分析\\多腔圆形束行波管单频点分析_pyqt_maingui_single_frequncy_super (2).exe",
+    "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\2-圆形束大信号\\普通圆形束行波管\\扫频分析\\多腔行波管全频域分析器_pyqt_noline__maingui_mixd_with_pvt-vceam_super.exe",
+    "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\2-圆形束大信号\\普通圆形束行波管\\全周期相速度优化\\多腔行波管单频点全周期相速优化器_pyqt_noline__pvtopt-ddeal-vcbeam-2026.exe",
+    "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\2-圆形束大信号\\普通圆形束行波管\\全周期相速度优化\\多腔行波管多频点全周期相速优化器_pyqt_noline__pvtopt-mutilfreq-cma_es-vcbeam-2026.exe",
+    "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\2-圆形束大信号\\普通圆形束行波管\\全周期相速度优化\\多腔行波管多频点全周期相速优化器_pyqt_noline__pvtopt-mutilfreq-mode_al-vcbeam-2026.exe",
+    "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\2-圆形束大信号\\普通圆形束行波管\\全周期相速度优化\\多腔行波管多频点全周期相速优化器_pyqt_noline__pvtopt-mutilfreq-morvea_al_vcbeam-super.exe"
+  ],
+  "recent": [
+    "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\0-数据前处理\\hfss数据后处理_simple.exe",
+    "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\2-圆形束大信号\\混合色散圆形束行波管\\超级混合色散\\超级混合色散多腔行波管全频域分析器_pyqt_noline__maingui_mixd_with_pvt-vcbmutilply_vmutilsesan-super.exe",
+    "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\0-数据前处理\\hfss_cst数据后处理_advance.exe",
+    "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\2-圆形束大信号\\普通圆形束行波管\\version_2026\\单频点分析\\多腔圆形束行波管单频点分析_pyqt_maingui_single_frequncy_mixdesperd-2026.exe",
+    "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\1-线性理论\\多腔行波管线性理论频域计算器_pyqt_line_gain_main-mixd-morecomplex_vn_pyqt_.exe",
+    "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\1-线性理论\\多腔行波管线性理论单频点计算器_line_gain_gui-mixd-simple_v3x.exe",
+    "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\1-线性理论\\单频点线性理论计算器line_gain_gui_vclassic-pyqt5.exe",
+    "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\1-线性理论\\单端行波管线性理论频域优化器_pyqt_line_gainfreqproductopt_single-pyqt.exe",
+    "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\1-线性理论\\useful_tool_cn_calc-pyqt5.exe",
+    "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\2-圆形束大信号\\普通圆形束行波管\\version_2026\\扫频分析\\多腔行波管全频域分析器_pyqt_noline__maingui_mixd_with_pvt-vceam_super.exe",
+    "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\3-带状束流大信号\\普通带状束行波管\\version_2026\\单频点分析\\多腔带状束行波管单频点计算器_pyqt_maingui_single_frequncy_advanced_vu_2026.exe",
+    "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\2-圆形束大信号\\普通圆形束行波管\\version_2026\\全周期相速度优化\\多腔行波管多频点全周期相速优化器_pyqt_noline__pvtopt-mutilfreq-mode_al-vcbeam-2026.exe",
+    "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\2-圆形束大信号\\普通圆形束行波管\\version_2026\\全周期相速度优化\\多腔行波管多频点全周期相速优化器_pyqt_noline__pvtopt-mutilfreq-morvea_al_vcbeam-super.exe",
+    "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\2-圆形束大信号\\普通圆形束行波管\\version_2026\\单频点分析\\多腔圆形束行波管单频点分析_pyqt_maingui_single_frequncy_super (2).exe"
+  ],
+  "history": [
+    {
+      "name": "多腔圆形束行波管单频点分析_PYQT_MAINGUI_SINGLE_FREQUNCY_SUPER (2)",
+      "path": "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\2-圆形束大信号\\普通圆形束行波管\\version_2026\\单频点分析\\多腔圆形束行波管单频点分析_pyqt_maingui_single_frequncy_super (2).exe",
+      "time": "2026-12-07T20:05:49",
+      "success": true
+    },
+    {
+      "name": "HFSS数据后处理_Simple",
+      "path": "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\0-数据前处理\\hfss数据后处理_simple.exe",
+      "time": "2026-12-07T20:06:03",
+      "success": true
+    },
+    {
+      "name": "单端行波管线性理论频域优化器_PYQT_Line_GainFreqProductOPT_SINGLE-PYQT",
+      "path": "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\1-线性理论\\单端行波管线性理论频域优化器_pyqt_line_gainfreqproductopt_single-pyqt.exe",
+      "time": "2026-12-07T20:06:07",
+      "success": true
+    },
+    {
+      "name": "单频点线性理论计算器Line_Gain_GUI_VCLASSIC-PYQT5",
+      "path": "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\1-线性理论\\单频点线性理论计算器line_gain_gui_vclassic-pyqt5.exe",
+      "time": "2026-12-07T20:06:14",
+      "success": true
+    },
+    {
+      "name": "多腔行波管全频域分析器_PYQT_NOLine__MAINGUI_MIXD_WITH_PVT-VCEAM_SUPER",
+      "path": "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\2-圆形束大信号\\普通圆形束行波管\\version_2026\\扫频分析\\多腔行波管全频域分析器_pyqt_noline__maingui_mixd_with_pvt-vceam_super.exe",
+      "time": "2026-12-07T20:06:25",
+      "success": true
+    },
+    {
+      "name": "多腔行波管多频点全周期相速优化器_PYQT_NOLine__PVTOPT-MUTILFREQ-MORVEA_AL_VCBEAM-SUPER",
+      "path": "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\2-圆形束大信号\\普通圆形束行波管\\version_2026\\全周期相速度优化\\多腔行波管多频点全周期相速优化器_pyqt_noline__pvtopt-mutilfreq-morvea_al_vcbeam-super.exe",
+      "time": "2026-12-07T20:06:40",
+      "success": true
+    },
+    {
+      "name": "多腔行波管多频点全周期相速优化器_PYQT_NOLine__PVTOPT-MUTILFREQ-MORVEA_AL_VCBEAM-SUPER",
+      "path": "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\2-圆形束大信号\\普通圆形束行波管\\version_2026\\全周期相速度优化\\多腔行波管多频点全周期相速优化器_pyqt_noline__pvtopt-mutilfreq-morvea_al_vcbeam-super.exe",
+      "time": "2026-12-07T20:07:06",
+      "success": true
+    },
+    {
+      "name": "单频点线性理论计算器Line_Gain_GUI_VCLASSIC-PYQT5",
+      "path": "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\1-线性理论\\单频点线性理论计算器line_gain_gui_vclassic-pyqt5.exe",
+      "time": "2026-12-07T20:07:22",
+      "success": true
+    },
+    {
+      "name": "多腔行波管多频点全周期相速优化器_PYQT_NOLine__PVTOPT-MUTILFREQ-MODE_AL-VCBEAM-2026",
+      "path": "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\2-圆形束大信号\\普通圆形束行波管\\version_2026\\全周期相速度优化\\多腔行波管多频点全周期相速优化器_pyqt_noline__pvtopt-mutilfreq-mode_al-vcbeam-2026.exe",
+      "time": "2026-12-07T20:07:40",
+      "success": true
+    },
+    {
+      "name": "多腔带状束行波管单频点计算器_PYQT_MAINGUI_SINGLE_FREQUNCY_Advanced_VU_2026",
+      "path": "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\3-带状束流大信号\\普通带状束行波管\\version_2026\\单频点分析\\多腔带状束行波管单频点计算器_pyqt_maingui_single_frequncy_advanced_vu_2026.exe",
+      "time": "2026-12-07T20:08:00",
+      "success": true
+    },
+    {
+      "name": "HFSS_CST数据后处理_Advance",
+      "path": "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\0-数据前处理\\hfss_cst数据后处理_advance.exe",
+      "time": "2026-12-07T20:13:23",
+      "success": true
+    },
+    {
+      "name": "HFSS_CST数据后处理_Advance",
+      "path": "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\0-数据前处理\\hfss_cst数据后处理_advance.exe",
+      "time": "2026-12-07T20:16:48",
+      "success": false
+    },
+    {
+      "name": "多腔行波管全频域分析器_PYQT_NOLine__MAINGUI_MIXD_WITH_PVT-VCEAM_SUPER",
+      "path": "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\2-圆形束大信号\\普通圆形束行波管\\version_2026\\扫频分析\\多腔行波管全频域分析器_pyqt_noline__maingui_mixd_with_pvt-vceam_super.exe",
+      "time": "2026-12-07T20:17:59",
+      "success": true
+    },
+    {
+      "name": "HFSS数据后处理_Simple",
+      "path": "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\0-数据前处理\\hfss数据后处理_simple.exe",
+      "time": "2026-12-07T21:24:51",
+      "success": true
+    },
+    {
+      "name": "HFSS_CST数据后处理_Advance",
+      "path": "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\0-数据前处理\\hfss_cst数据后处理_advance.exe",
+      "time": "2026-12-07T21:29:18",
+      "success": false
+    },
+    {
+      "name": "HFSS数据后处理_Simple",
+      "path": "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\0-数据前处理\\hfss数据后处理_simple.exe",
+      "time": "2026-12-07T21:29:21",
+      "success": true
+    },
+    {
+      "name": "Useful_Tool_CN_calc-PYQT5",
+      "path": "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\1-线性理论\\useful_tool_cn_calc-pyqt5.exe",
+      "time": "2026-12-07T21:29:39",
+      "success": true
+    },
+    {
+      "name": "单端行波管线性理论频域优化器_PYQT_Line_GainFreqProductOPT_SINGLE-PYQT",
+      "path": "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\1-线性理论\\单端行波管线性理论频域优化器_pyqt_line_gainfreqproductopt_single-pyqt.exe",
+      "time": "2026-12-07T21:29:41",
+      "success": true
+    },
+    {
+      "name": "单频点线性理论计算器Line_Gain_GUI_VCLASSIC-PYQT5",
+      "path": "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\1-线性理论\\单频点线性理论计算器line_gain_gui_vclassic-pyqt5.exe",
+      "time": "2026-12-07T21:29:43",
+      "success": true
+    },
+    {
+      "name": "多腔行波管线性理论单频点计算器_Line_Gain_GUI-MIXD-SIMPLE_V3X",
+      "path": "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\1-线性理论\\多腔行波管线性理论单频点计算器_line_gain_gui-mixd-simple_v3x.exe",
+      "time": "2026-12-07T21:29:45",
+      "success": true
+    },
+    {
+      "name": "多腔行波管线性理论频域计算器_PYQT_Line_Gain_MAIN-MIXD-MORECOMPLEX_VN_PYQT_",
+      "path": "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\1-线性理论\\多腔行波管线性理论频域计算器_pyqt_line_gain_main-mixd-morecomplex_vn_pyqt_.exe",
+      "time": "2026-12-07T21:29:47",
+      "success": true
+    },
+    {
+      "name": "多腔圆形束行波管单频点分析_PYQT_MAINGUI_SINGLE_FREQUNCY_MIXDesperD-2026",
+      "path": "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\2-圆形束大信号\\普通圆形束行波管\\version_2026\\单频点分析\\多腔圆形束行波管单频点分析_pyqt_maingui_single_frequncy_mixdesperd-2026.exe",
+      "time": "2026-12-07T21:30:37",
+      "success": true
+    },
+    {
+      "name": "HFSS_CST数据后处理_Advance",
+      "path": "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\0-数据前处理\\hfss_cst数据后处理_advance.exe",
+      "time": "2026-12-07T21:38:44",
+      "success": true
+    },
+    {
+      "name": "HFSS数据后处理_Simple",
+      "path": "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\0-数据前处理\\hfss数据后处理_simple.exe",
+      "time": "2026-12-07T21:38:46",
+      "success": true
+    },
+    {
+      "name": "超级混合色散多腔行波管全频域分析器_PYQT_NOLine__MAINGUI_MIXD_WITH_PVT-VCBMUTILPLY_VMUTILSESAN-SUPER",
+      "path": "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\2-圆形束大信号\\混合色散圆形束行波管\\超级混合色散\\超级混合色散多腔行波管全频域分析器_pyqt_noline__maingui_mixd_with_pvt-vcbmutilply_vmutilsesan-super.exe",
+      "time": "2026-12-07T21:49:24",
+      "success": true
+    },
+    {
+      "name": "HFSS数据后处理_Simple",
+      "path": "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\0-数据前处理\\hfss数据后处理_simple.exe",
+      "time": "2026-12-07T21:51:39",
+      "success": true
+    }
+  ],
+  "program_params": {
+    "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\0-数据前处理\\hfss_cst数据后处理_advance.exe": {
+      "work_dir": "E:\\Documents\\Coding\\Python_TWT_EXE\\TWT可执行程序\\HF\\0-数据前处理",
+      "params": [],
+      "env_vars": {},
+      "run_as_admin": false,
+      "start_minimized": false
+    },
+    "e:\\documents\\coding\\python_twt_exe\\twt可执行程序\\hf\\2-圆形束大信号\\普通圆形束行波管\\version_2026\\扫频分析\\多腔行波管全频域分析器_pyqt_noline__maingui_mixd_with_pvt-vceam_super.exe": {
+      "work_dir": "E:\\Documents\\Coding\\Python_TWT_EXE\\TWT可执行程序\\HF\\2-圆形束大信号\\普通圆形束行波管\\Version_2026\\扫频分析",
+      "params": [],
+      "env_vars": {
+        "OMP_NUM_THREADS": "8"
+      },
+      "run_as_admin": false,
+      "start_minimized": false
+    }
+  },
+  "workflows": [
+    {
+      "id": "preset-circular-multifreq-standard",
+      "name": "圆形束行波管多频点全周期相速度优化标准流",
+      "description": "从 HFSS 数据后处理到三频点全周期相速度优化的标准计算链路，适用于普通圆形束多腔行波管：生成数据表 A → 优化 Ve → 确定同步频点 M → 定位 Ma/M/Mb → 三频点相速优化。",
+      "builtin": true,
+      "steps": [
+        {
+          "title": "数据前处理 · 生成数据表 A",
+          "path": "E:\\Documents\\Coding\\Python_TWT_EXE\\TWT可执行程序\\HF\\0-数据前处理\\HFSS数据后处理_Simple.exe",
+          "hint": "提示用户操作：启动「HFSS 数据后处理（Simple）」，导入 HFSS 导出的仿真数据并完成数据后处理，得到后续计算所需的数据表 A（色散特性、耦合阻抗等）。完成后请记录数据表 A 的保存路径与文件名。",
+          "note": "产出：数据表 A"
+        },
+        {
+          "title": "线性理论频域优化 · 收敛工作电压 Ve",
+          "path": "E:\\Documents\\Coding\\Python_TWT_EXE\\TWT可执行程序\\HF\\1-线性理论\\单端行波管线性理论频域优化器_PYQT_Line_GainFreqProductOPT_SINGLE-PYQT.exe",
+          "hint": "提示用户操作：将数据表 A 载入「单端行波管线性理论频域优化器」，以工作电压 Ve 为优化变量，使双边增益收敛，并使「增益带宽乘积 G·B」达到最大。完成后记录最优工作电压 Ve。",
+          "note": "产出：最优工作电压 Ve"
+        },
+        {
+          "title": "单频点同步计算 · 确定完全同步频点 M",
+          "path": "E:\\Documents\\Coding\\Python_TWT_EXE\\TWT可执行程序\\HF\\1-线性理论\\单频点线性理论计算器Line_Gain_GUI_VCLASSIC-PYQT5.exe",
+          "hint": "提示用户操作：将上一步优化得到的工作电压 Ve 输入「单频点线性理论计算器」，计算同步条件并确定完全同步频点 M（中心频率）。完成后记录频点 M 的数值。",
+          "note": "产出：同步频点 M"
+        },
+        {
+          "title": "大信号扫频 · 定位 Ma / M / Mb 三频点",
+          "path": "E:\\Documents\\Coding\\Python_TWT_EXE\\TWT可执行程序\\HF\\2-圆形束大信号\\普通圆形束行波管\\Version_2026\\扫频分析\\多腔行波管全频域分析器_PYQT_NOLine__MAINGUI_MIXD_WITH_PVT-VCEAM_SUPER.exe",
+          "hint": "提示用户操作：启动「多腔行波管全频域分析器」，输入优化后的工作电压 Ve 与数据表 A；以同步频点 M 的耦合阻抗为几何中心，选取三个频点 Ma、M、Mb，并调整优化周期数，使在指定输入功率 Pin 下 Ma、M、Mb 三个频点的输出功率到达第一个极小值。",
+          "note": "产出：三频点 Ma、M、Mb 与优化周期数"
+        },
+        {
+          "title": "多频点全周期相速度优化",
+          "path": "E:\\Documents\\Coding\\Python_TWT_EXE\\TWT可执行程序\\HF\\2-圆形束大信号\\普通圆形束行波管\\Version_2026\\全周期相速度优化\\多腔行波管多频点全周期相速优化器_PYQT_NOLine__PVTOPT-MUTILFREQ-MORVEA_AL_VCBEAM-SUPER.exe",
+          "hint": "提示用户操作：启动「多频点全周期相速优化器（MORVEA_AL_VCBEAM-SUPER）」，输入 Ma、M、Mb 三个频点的色散数据、耦合阻抗数据以及电子束电压、电流、填充比等固定参数，执行全周期相速度优化，使 Ma、M、Mb 三个频点的输出功率最大化。",
+          "note": "产出：优化后的周期相速度分布"
+        }
+      ],
+      "statuses": [
+        "pending",
+        "pending",
+        "pending",
+        "pending",
+        "pending"
+      ]
+    }
+  ]
+}
