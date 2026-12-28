@@ -1,0 +1,83 @@
+# -*- coding: utf-8 -*-
+"""Static stdlib imports needed when Numba is shipped as source data.
+
+Nuitka cannot see imports inside source-data packages. Importing these here
+makes the compiled support modules available when Numba/llvmlite are imported
+at runtime. Numba and llvmlite themselves are intentionally not imported.
+"""
+import _collections_abc
+import abc
+import argparse
+import array
+import ast
+import asyncio
+import atexit
+import base64
+import builtins
+import cProfile
+import cmath
+import collections
+import collections.abc
+import contextlib
+import copy
+import copyreg
+import ctypes
+import dataclasses
+import datetime
+import dis
+import enum
+import errno
+import fnmatch
+import functools
+import gc
+import hashlib
+import heapq
+import html
+import importlib
+import importlib.machinery
+import importlib.metadata
+import importlib.resources
+import importlib.util
+import inspect
+import io
+import itertools
+import json
+import linecache
+import locale
+import logging
+import math
+import multiprocessing
+import numbers
+import opcode
+import operator
+import os
+import os.path
+import pathlib
+import pickle
+import pkgutil
+import platform
+import pprint
+import queue
+import random
+import re
+import shutil
+import string
+import struct
+import subprocess
+import sys
+import tempfile
+import textwrap
+import threading
+import time
+import timeit
+import tokenize
+import traceback
+import types
+import typing
+import unittest
+import uuid
+import warnings
+import weakref
+import winreg
+import xml.etree.ElementTree
+import zlib
